@@ -1,0 +1,25 @@
+[2026-03-18 23:17:57] [Test worker] INFO  c.h.d.product.ProductControllerTest - Starting ProductControllerTest using Java 21.0.10 with PID 67662 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:17:57] [Test worker] INFO  c.h.d.product.ProductControllerTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:17:58] [Test worker] INFO  c.h.d.product.ProductControllerTest - Started ProductControllerTest in 0.619 seconds (process running for 5.298)
+[2026-03-18 23:17:58] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - Starting ProductRepositoryTest using Java 21.0.10 with PID 67662 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:17:58] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:23:58] [Test worker] INFO  c.h.d.product.ProductControllerTest - Starting ProductControllerTest using Java 21.0.10 with PID 67915 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:23:58] [Test worker] INFO  c.h.d.product.ProductControllerTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:24:03] [Test worker] INFO  c.h.d.product.ProductControllerTest - Started ProductControllerTest in 5.829 seconds (process running for 6.797)
+[2026-03-18 23:24:04] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - Starting ProductRepositoryTest using Java 21.0.10 with PID 67915 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:24:04] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:29:39] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - Starting ProductRepositoryTest using Java 21.0.10 with PID 68219 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:29:39] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:29:44] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Starting ProductControllerTest using Java 21.0.10 with PID 68219 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:29:44] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:29:45] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Started ProductControllerTest in 1.073 seconds (process running for 7.287)
+[2026-03-18 23:39:49] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - Starting ProductRepositoryTest using Java 21.0.10 with PID 69609 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:39:49] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:39:50] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Starting ProductControllerTest using Java 21.0.10 with PID 69609 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:39:50] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:39:54] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Started ProductControllerTest in 4.077 seconds (process running for 6.498)
+[2026-03-18 23:44:15] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - Starting ProductRepositoryTest using Java 21.0.10 with PID 73923 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:44:15] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:44:16] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Starting ProductControllerTest using Java 21.0.10 with PID 73923 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 23:44:16] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 23:44:18] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Started ProductControllerTest in 2.559 seconds (process running for 16.095)

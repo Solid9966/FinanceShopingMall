@@ -1,0 +1,241 @@
+[2026-03-19 09:03:53] [http-nio-8080-exec-9] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanro
+[2026-03-19 09:04:03] [http-nio-8080-exec-10] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 09:04:03] [http-nio-8080-exec-10] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 09:07:35] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 09:07:35] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 10:22:57] [http-nio-8080-exec-9] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 10:22:57] [http-nio-8080-exec-9] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 10:24:56] [http-nio-8080-exec-7] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 10:24:56] [http-nio-8080-exec-7] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 10:59:54] [http-nio-8080-exec-9] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 10:59:54] [http-nio-8080-exec-9] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 11:09:45] [http-nio-8080-exec-5] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 11:09:45] [http-nio-8080-exec-5] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 11:14:39] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 11:14:39] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 11:29:25] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 11:29:25] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 11:33:41] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 11:33:41] [http-nio-8080-exec-8] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 11:41:08] [http-nio-8080-exec-4] INFO  c.h.domain.user.service.AuthService - 회원가입 시도 - email=aaa@example.com
+[2026-03-19 11:41:08] [http-nio-8080-exec-4] INFO  c.h.domain.user.service.AuthService - 회원가입 완료: aaa@example.com
+[2026-03-19 11:41:08] [http-nio-8080-exec-4] INFO  c.h.domain.user.service.AuthService - 계좌 생성 완료: 650-3903-9742
+[2026-03-19 13:12:27] [http-nio-8080-exec-4] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 13:12:27] [http-nio-8080-exec-4] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 14:35:18] [http-nio-8080-exec-10] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 14:35:18] [http-nio-8080-exec-10] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 14:36:45] [http-nio-8080-exec-4] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=testㅁㄴㅇㄹ@example.com
+[2026-03-19 14:37:25] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test1@example.com
+[2026-03-19 14:51:41] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 14:51:41] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 14:51:41] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 14:52:14] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 14:52:14] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 14:52:14] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 14:53:35] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 14:55:16] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 14:55:16] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 14:55:16] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 14:56:12] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:06:44] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:07:49] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:07:49] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:10:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:10:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:10:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:21:39] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:21:39] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:21:39] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:23:01] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:23:01] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:23:01] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:52:28] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 15:58:43] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=lol@example.com
+[2026-03-19 15:58:43] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 회원가입 완료: lol@example.com
+[2026-03-19 15:59:05] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=lol@example.com
+[2026-03-19 15:59:05] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=lol@example.com
+[2026-03-19 16:06:34] [http-nio-8080-exec-1] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 16:06:34] [http-nio-8080-exec-1] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 16:11:39] [http-nio-8080-exec-10] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 16:11:40] [http-nio-8080-exec-10] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 16:16:47] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=lol@example.com
+[2026-03-19 16:17:05] [http-nio-8080-exec-5] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=aaa@example.com
+[2026-03-19 16:17:44] [http-nio-8080-exec-4] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 16:17:44] [http-nio-8080-exec-4] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 16:30:01] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 16:30:01] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 17:11:49] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 17:21:04] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 17:21:04] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 17:23:02] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 17:23:02] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 17:33:25] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 17:44:36] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=hi@example.com
+[2026-03-19 17:44:36] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 회원가입 완료: hi@example.com
+[2026-03-19 17:44:55] [http-nio-8080-exec-10] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hi@example.com
+[2026-03-19 17:44:55] [http-nio-8080-exec-10] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hi@example.com
+[2026-03-19 17:47:47] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hi@example.com
+[2026-03-19 17:48:19] [http-nio-8080-exec-1] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=aaa@example.com
+[2026-03-19 17:48:28] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=bbb@example.com
+[2026-03-19 17:48:28] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 회원가입 완료: bbb@example.com
+[2026-03-19 17:48:37] [http-nio-8080-exec-6] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=bbb@example.com
+[2026-03-19 17:48:37] [http-nio-8080-exec-6] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=bbb@example.com
+[2026-03-19 17:49:28] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=bbb@example.com
+[2026-03-19 17:49:28] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 회원가입 완료: bbb@example.com
+[2026-03-19 17:49:44] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=bbb@example.com
+[2026-03-19 17:49:44] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=bbb@example.com
+[2026-03-19 18:00:34] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 18:00:35] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 18:03:02] [http-nio-8080-exec-5] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:03:02] [http-nio-8080-exec-5] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:14:40] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 18:14:40] [http-nio-8080-exec-3] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 18:21:42] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:21:42] [http-nio-8080-exec-2] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:28:13] [http-nio-8080-exec-7] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:28:13] [http-nio-8080-exec-7] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:32:01] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:32:01] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:33:57] [http-nio-8080-exec-4] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=wow@example.com
+[2026-03-19 18:34:07] [http-nio-8080-exec-6] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 18:34:07] [http-nio-8080-exec-6] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 18:38:08] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:38:08] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:45:35] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:45:35] [http-nio-8080-exec-8] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 19:09:54] [http-nio-8080-exec-1] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 19:09:54] [http-nio-8080-exec-1] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 19:17:08] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 19:22:10] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 19:22:10] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 19:34:49] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com
+[2026-03-19 19:36:54] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=test@example.com
+[2026-03-19 19:36:54] [http-nio-8080-exec-9] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=test@example.com
+[2026-03-19 19:39:06] [http-nio-8080-exec-7] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 19:39:06] [http-nio-8080-exec-7] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=hanaro
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=integration-user@example.com
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: integration-user@example.com
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 시도 - email=login-user@example.com
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AuthService - 회원가입 완료: login-user@example.com
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 시도 - email=login-user@example.com
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AuthService - 로그인 성공 - email=login-user@example.com

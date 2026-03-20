@@ -1,0 +1,89 @@
+[2026-03-18 09:15:58][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 40423 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 09:15:58][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 09:15:58][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 09:16:00][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 09:16:01][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 3.743 seconds (process running for 4.243)
+[2026-03-18 09:27:10][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 40922 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 09:27:10][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 09:27:10][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 09:27:13][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 09:27:13][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 3.809 seconds (process running for 4.283)
+[2026-03-18 09:35:10][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 41312 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 09:35:10][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 09:35:10][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 09:35:14][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 09:38:42][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 41479 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 09:38:42][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 09:38:42][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 09:38:46][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 09:38:47][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 5.661 seconds (process running for 6.261)
+[2026-03-18 10:07:49][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 42680 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:07:49][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:07:49][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:07:54][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:07:55][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 7.233 seconds (process running for 7.818)
+[2026-03-18 10:24:05][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 43345 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:24:05][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:24:05][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:24:11][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:25:45][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 43425 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:25:45][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:25:45][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:25:50][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:27:09][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 43485 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:27:09][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:27:09][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:27:11][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:28:18][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 43554 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:28:18][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:28:18][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:28:21][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:28:22][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 3.426 seconds (process running for 3.947)
+[2026-03-18 10:40:50][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 44133 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:40:50][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:40:50][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:40:57][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:40:58][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 8.749 seconds (process running for 10.05)
+[2026-03-18 10:41:42][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 44201 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:41:42][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:41:42][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:41:45][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:41:46][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 3.522 seconds (process running for 3.982)
+[2026-03-18 10:46:27][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 44418 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:46:27][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:46:27][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:46:34][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:46:35][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 8.444 seconds (process running for 9.148)
+[2026-03-18 10:53:07][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 44683 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 10:53:07][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 10:53:07][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 10:53:12][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 10:53:13][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 6.637 seconds (process running for 7.294)
+[2026-03-18 11:02:52][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 45106 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 11:02:52][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 11:02:52][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 11:02:56][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 11:02:57][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 6.406 seconds (process running for 7.136)
+[2026-03-18 13:38:56][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 51577 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 13:38:56][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 13:38:56][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 13:39:01][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 13:39:02][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 6.551 seconds (process running for 7.126)
+[2026-03-18 15:19:14][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 56040 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 15:19:14][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 15:19:14][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 15:21:20][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 56153 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 15:21:20][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 15:21:20][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 15:21:24][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 15:21:24][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 5.08 seconds (process running for 5.826)
+[2026-03-18 15:32:12][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 56603 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 15:32:12][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 15:32:12][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 15:32:15][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 15:32:16][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 3.707 seconds (process running for 4.403)
+[2026-03-18 15:39:30][main] INFO  com.hanaro.HanaroApplication - Starting HanaroApplication using Java 21.0.10 with PID 56911 (/Users/su_wo/Documents/GitHub/hanaro/build/classes/java/main started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-18 15:39:30][main] DEBUG com.hanaro.HanaroApplication - Running with Spring Boot v4.0.3, Spring v7.0.5
+[2026-03-18 15:39:30][main] INFO  com.hanaro.HanaroApplication - No active profile set, falling back to 1 default profile: "default"
+[2026-03-18 15:39:33][main] DEBUG c.h.s.jwt.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+[2026-03-18 15:39:34][main] INFO  com.hanaro.HanaroApplication - Started HanaroApplication in 5.205 seconds (process running for 5.796)

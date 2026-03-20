@@ -1,0 +1,308 @@
+[2026-03-19 10:24:10] [http-nio-8080-exec-5] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 시도 - name=가즈아아 예적금
+[2026-03-19 10:24:10] [http-nio-8080-exec-5] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 완료 - id=4, name=가즈아아 예적금
+[2026-03-19 11:15:17] [http-nio-8080-exec-9] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 시도 - name=제발루 예적금
+[2026-03-19 11:15:17] [http-nio-8080-exec-9] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 완료 - id=5, name=제발루 예적금
+[2026-03-19 11:29:59] [http-nio-8080-exec-9] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 시도 - name=가즈아 제발 예적금
+[2026-03-19 11:29:59] [http-nio-8080-exec-9] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 완료 - id=6, name=가즈아 제발 예적금
+[2026-03-19 11:34:23] [http-nio-8080-exec-2] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 시도 - name=원하나 적금
+[2026-03-19 11:34:23] [http-nio-8080-exec-2] INFO  c.h.d.p.service.ProductAdminService - 상품 등록 완료 - id=7, name=원하나 적금
+[2026-03-19 13:03:47] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - Starting ProductRepositoryTest using Java 21.0.10 with PID 90722 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-19 13:03:47] [Test worker] INFO  c.h.d.p.R.ProductRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-19 13:03:48] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Starting ProductControllerTest using Java 21.0.10 with PID 90722 (started by su_wo in /Users/su_wo/Documents/GitHub/hanaro)
+[2026-03-19 13:03:48] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - No active profile set, falling back to 1 default profile: "default"
+[2026-03-19 13:03:53] [Test worker] INFO  c.h.d.p.c.ProductControllerTest - Started ProductControllerTest in 4.479 seconds (process running for 7.13)
+[2026-03-19 14:50:46] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 14:50:46] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 14:50:46] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 14:50:46] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 14:50:46] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 14:50:46] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 14:51:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 14:51:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 14:51:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 14:51:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 14:51:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 14:51:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 14:52:15] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 14:52:15] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 14:52:15] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 14:52:15] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 14:52:15] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 14:52:15] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 14:53:37] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 14:53:37] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 14:53:37] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 14:53:37] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 14:53:37] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 14:53:37] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 14:56:13] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 14:56:13] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 14:56:13] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 14:56:13] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 14:56:13] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 14:56:13] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:11:58] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:11:58] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 15:21:40] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 15:23:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 15:52:31] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 16:12:24] [http-nio-8080-exec-4] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=올림픽 예적금
+[2026-03-19 16:12:24] [http-nio-8080-exec-4] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=올림픽 예적금
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 16:30:03] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 17:11:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 17:33:26] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 17:39:43] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 17:39:43] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 17:39:43] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 17:39:43] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 17:39:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 17:39:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 17:39:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 17:39:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 17:39:44] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:04:48] [http-nio-8080-exec-8] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=호호호 예적금
+[2026-03-19 18:04:48] [http-nio-8080-exec-8] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=호호호 예적금
+[2026-03-19 18:09:04] [http-nio-8080-exec-3] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=5
+[2026-03-19 18:09:04] [http-nio-8080-exec-3] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=5, name=올림픽 예적금
+[2026-03-19 18:10:21] [http-nio-8080-exec-6] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=5
+[2026-03-19 18:10:21] [http-nio-8080-exec-6] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=5
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 18:19:59] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:20:54] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:20:54] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 18:20:55] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:23:21] [http-nio-8080-exec-6] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=4
+[2026-03-19 18:23:21] [http-nio-8080-exec-6] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=4, name=올림픽 예적금
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 18:31:04] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 18:31:05] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:32:22] [http-nio-8080-exec-9] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:32:22] [http-nio-8080-exec-9] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=올림픽 예적금
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 18:44:23] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 18:44:24] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:46:33] [http-nio-8080-exec-4] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:46:33] [http-nio-8080-exec-4] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=올림픽 예적금
+[2026-03-19 18:47:48] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:47:48] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 18:47:48] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 18:47:48] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 18:47:48] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 18:47:48] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 18:47:51] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:17:08] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:17:08] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 19:17:08] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 19:17:08] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 19:17:08] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 19:17:08] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 19:17:10] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:35:38] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:35:38] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 19:35:38] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 19:35:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 19:35:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 19:35:39] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 19:35:41] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 19:40:09] [http-nio-8080-exec-10] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=개꿀 예적금
+[2026-03-19 19:40:09] [http-nio-8080-exec-10] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=7, name=개꿀 예적금
+[2026-03-19 23:23:32] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 23:23:32] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정된 상품명
+[2026-03-19 23:23:32] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=통합테스트 상품
+[2026-03-19 23:23:32] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=5, name=통합테스트 상품
+[2026-03-19 23:23:32] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=4
+[2026-03-19 23:23:32] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=4
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=신규 상품
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=신규 상품
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 시도 - id=3
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 삭제 완료 - id=3
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 완료 - id=1, name=수정 상품
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 시도 - name=파일 상품
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 등록 완료 - id=null, name=파일 상품
+[2026-03-19 23:23:34] [Test worker] INFO  c.hanaro.service.ProductAdminService - 상품 수정 시도 - id=1

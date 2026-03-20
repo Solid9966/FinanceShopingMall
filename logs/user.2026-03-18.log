@@ -1,0 +1,2 @@
+[2026-03-18 22:25:04] [http-nio-8080-exec-2] INFO  c.h.domain.user.service.AuthService - 로그인 시도 - email=hanaro
+[2026-03-18 22:25:04] [http-nio-8080-exec-2] INFO  c.h.domain.user.service.AuthService - 로그인 성공 - email=hanaro

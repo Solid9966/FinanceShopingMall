@@ -1,0 +1,332 @@
+[2026-03-19 14:51:41] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 240-5916-8516
+[2026-03-19 14:52:14] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 605-2577-7791
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 985-6816-1422
+[2026-03-19 14:53:36] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 841-3408-6631
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 14:55:15] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 153-2012-9304
+[2026-03-19 14:55:16] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 346-3953-3276
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=null
+[2026-03-19 14:55:16] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=null, productId=1
+[2026-03-19 14:56:11] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 14:56:11] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 14:56:11] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 14:56:11] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 14:56:12] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 14:56:12] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 271-7983-4869
+[2026-03-19 14:56:12] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 352-5027-3094
+[2026-03-19 14:56:13] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 634-1540-4526
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 117-2426-8254
+[2026-03-19 15:06:43] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 987-4316-9083
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:06:44] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 401-1717-2000
+[2026-03-19 15:06:44] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:07:49] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 225-5655-4587
+[2026-03-19 15:07:50] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 783-8769-3650
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:07:50] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:07:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:07:51] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 454-8599-8077
+[2026-03-19 15:07:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:10:50] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:10:50] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:10:50] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 579-6242-8178
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 744-4213-9822
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:10:51] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 764-1184-9170
+[2026-03-19 15:10:51] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 258-9071-6370
+[2026-03-19 15:11:58] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 509-9184-3621
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:11:59] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 441-8503-7214
+[2026-03-19 15:11:59] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:21:38] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 736-6328-6165
+[2026-03-19 15:21:39] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 270-7982-8301
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:21:39] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 400-7767-3353
+[2026-03-19 15:21:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:21:40] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 15:21:40] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:21:40] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:21:40] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 15:23:01] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:23:01] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:23:01] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 523-4535-3444
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 949-1614-3684
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:23:02] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 140-6295-7054
+[2026-03-19 15:23:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:23:04] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 15:23:04] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:23:04] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:23:04] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 790-1678-7008
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 454-3959-1308
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 15:52:29] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 189-6455-3873
+[2026-03-19 15:52:29] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 15:52:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 15:52:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 15:52:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 15:52:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 15:58:43] [http-nio-8080-exec-2] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 981-6262-6623
+[2026-03-19 16:00:08] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=lol@example.com, productId=1
+[2026-03-19 16:00:08] [http-nio-8080-exec-8] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 232-1414-5464
+[2026-03-19 16:00:08] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=lol@example.com
+[2026-03-19 16:00:27] [http-nio-8080-exec-10] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=3, email=lol@example.com
+[2026-03-19 16:00:27] [http-nio-8080-exec-10] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=3, interest=0.0
+[2026-03-19 16:00:27] [http-nio-8080-exec-10] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=5, amount=1000000
+[2026-03-19 16:00:27] [http-nio-8080-exec-10] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=3
+[2026-03-19 16:13:13] [http-nio-8080-exec-3] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test@example.com
+[2026-03-19 16:13:20] [http-nio-8080-exec-6] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=lol@example.com
+[2026-03-19 16:13:28] [http-nio-8080-exec-7] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=al@example.com
+[2026-03-19 16:13:43] [http-nio-8080-exec-8] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=twice
+[2026-03-19 16:18:41] [http-nio-8080-exec-6] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=2
+[2026-03-19 16:18:59] [http-nio-8080-exec-7] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=2
+[2026-03-19 16:18:59] [http-nio-8080-exec-7] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 123-4567-8902
+[2026-03-19 16:18:59] [http-nio-8080-exec-7] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 16:19:37] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=3, email=test@example.com
+[2026-03-19 16:19:37] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=3, interest=0.0
+[2026-03-19 16:19:37] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=4, amount=3000000
+[2026-03-19 16:19:37] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=3
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 257-2917-9888
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 719-1005-8517
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 16:30:02] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 444-4881-1243
+[2026-03-19 16:30:02] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 16:30:03] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 16:30:03] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 16:30:03] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 16:30:03] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 16:42:29] [http-nio-8080-exec-10] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=2
+[2026-03-19 16:42:29] [http-nio-8080-exec-10] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 123-4567-8902
+[2026-03-19 16:42:29] [http-nio-8080-exec-10] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 16:42:49] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=3, email=test@example.com
+[2026-03-19 16:42:49] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=3, interest=0.0
+[2026-03-19 16:42:49] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=6, amount=3000000
+[2026-03-19 16:42:49] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=3
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 010-6184-7116
+[2026-03-19 17:11:48] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 010-9938-4232
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 17:11:49] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 010-5740-6994
+[2026-03-19 17:11:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 17:11:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 17:11:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 17:11:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 17:11:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 956-7384-1357
+[2026-03-19 17:33:24] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 364-6134-1692
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 17:33:25] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 632-3715-5172
+[2026-03-19 17:33:25] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 17:33:26] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 17:33:26] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 17:33:26] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 17:33:26] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 195-4411-2063, initialBalance=10000000
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 178-6471-3501, initialBalance=10000000
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=1000000
+[2026-03-19 17:39:42] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 631-9136-3681, initialBalance=0
+[2026-03-19 17:39:42] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 17:39:44] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 17:39:44] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 17:39:44] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 17:39:44] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 17:44:36] [http-nio-8080-exec-9] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 711-2294-9337, initialBalance=10000000
+[2026-03-19 17:48:28] [http-nio-8080-exec-3] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 485-4479-9858, initialBalance=10000000
+[2026-03-19 17:49:28] [http-nio-8080-exec-8] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 704-6916-3529, initialBalance=10000000
+[2026-03-19 17:50:14] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=bbb@example.com, productId=1
+[2026-03-19 17:50:14] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=bbb@example.com, sourceAccount=704-6916-3529, amount=1000000
+[2026-03-19 17:50:14] [http-nio-8080-exec-3] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 813-2606-8292, initialBalance=0
+[2026-03-19 17:50:14] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=bbb@example.com
+[2026-03-19 18:10:52] [http-nio-8080-exec-7] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=1
+[2026-03-19 18:11:03] [http-nio-8080-exec-8] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test@example.com
+[2026-03-19 18:11:54] [http-nio-8080-exec-9] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=3, status=ACTIVE
+[2026-03-19 18:11:56] [http-nio-8080-exec-10] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=3, status=CANCELLED
+[2026-03-19 18:12:30] [http-nio-8080-exec-1] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 18:12:36] [http-nio-8080-exec-4] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=2
+[2026-03-19 18:16:53] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=4
+[2026-03-19 18:16:53] [http-nio-8080-exec-8] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=100000
+[2026-03-19 18:16:57] [http-nio-8080-exec-9] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=4
+[2026-03-19 18:16:57] [http-nio-8080-exec-9] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=100000
+[2026-03-19 18:16:57] [http-nio-8080-exec-9] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 123-4567-8903, initialBalance=0
+[2026-03-19 18:16:57] [http-nio-8080-exec-9] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 18:17:57] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=4, email=test@example.com
+[2026-03-19 18:18:27] [http-nio-8080-exec-4] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=3, email=test@example.com
+[2026-03-19 18:18:27] [http-nio-8080-exec-4] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=3, interest=0.0
+[2026-03-19 18:18:27] [http-nio-8080-exec-4] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=4, amount=100000
+[2026-03-19 18:18:27] [http-nio-8080-exec-4] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=3
+[2026-03-19 18:20:54] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 18:20:54] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 18:20:54] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 258-7996-2580, initialBalance=0
+[2026-03-19 18:20:54] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 완료 - subscriptionId=1, amount=1016000, interest=16000.0, maturityAccount=258-7996-2580
+[2026-03-19 18:20:54] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 18:23:58] [http-nio-8080-exec-7] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=2
+[2026-03-19 18:24:03] [http-nio-8080-exec-8] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 18:24:03] [http-nio-8080-exec-8] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 570-5846-2249, initialBalance=0
+[2026-03-19 18:24:03] [http-nio-8080-exec-8] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 완료 - subscriptionId=1, amount=1016000, interest=16000.0, maturityAccount=570-5846-2249
+[2026-03-19 18:35:10] [http-nio-8080-exec-9] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 996-2967-4787, initialBalance=0
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 완료 - subscriptionId=1, amount=1016000, interest=16000.0, maturityAccount=996-2967-4787
+[2026-03-19 18:47:47] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 728-1342-7933, initialBalance=10000000
+[2026-03-19 18:47:48] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 900-8283-6595, initialBalance=10000000
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=1000000
+[2026-03-19 18:47:49] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 946-3529-1996, initialBalance=0
+[2026-03-19 18:47:49] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 18:47:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 18:47:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 18:47:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 18:47:51] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 927-8026-7687, initialBalance=0
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 완료 - subscriptionId=1, amount=1016000, interest=16000.0, maturityAccount=927-8026-7687
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 475-7721-5125, initialBalance=10000000
+[2026-03-19 19:17:07] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 830-7521-6731, initialBalance=10000000
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=1000000
+[2026-03-19 19:17:09] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 467-1871-9917, initialBalance=0
+[2026-03-19 19:17:09] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 19:17:10] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 19:17:10] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 19:17:10] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 19:17:10] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 19:24:42] [http-nio-8080-exec-4] INFO  com.hanaro.service.AccountService - 계좌 이체 완료 - email=test@example.com, from=123-4567-8901, to=234-5678-9012, amount=10
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 480-9603-8087, initialBalance=10000000
+[2026-03-19 19:34:50] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 083-2103-6020, initialBalance=10000000
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 196-1314-7214, initialBalance=0
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 완료 - subscriptionId=1, amount=1016000, interest=16000.0, maturityAccount=196-1314-7214
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 033-1886-3109, initialBalance=10000000
+[2026-03-19 19:35:38] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 451-3699-8706, initialBalance=10000000
+[2026-03-19 19:35:39] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 19:35:40] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 19:35:40] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 19:35:40] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 19:35:40] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 19:35:40] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=1000000
+[2026-03-19 19:35:40] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 618-2879-9381, initialBalance=0
+[2026-03-19 19:35:40] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 19:35:41] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 19:35:41] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 19:35:41] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 19:35:41] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
+[2026-03-19 19:37:43] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 19:37:43] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 19:37:43] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 19:37:43] [http-nio-8080-exec-3] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 19:40:44] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=7
+[2026-03-19 19:40:44] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=1000
+[2026-03-19 19:40:44] [http-nio-8080-exec-1] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 030-6282-3598, initialBalance=0
+[2026-03-19 19:40:44] [http-nio-8080-exec-1] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=2, status=ACTIVE
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 182-6720-4760, initialBalance=0
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 완료 - subscriptionId=1, amount=1016000, interest=16000.0, maturityAccount=182-6720-4760
+[2026-03-19 23:23:31] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 724-5474-5248, initialBalance=10000000
+[2026-03-19 23:23:32] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 979-1422-3484, initialBalance=10000000
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 시도 - subscriptionId=1, email=test@example.com
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 이자 계산 - subscriptionId=1, interest=0.0
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 계좌 반영 - accountId=1, amount=1000000
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 해지 완료 - subscriptionId=1
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 시도 - email=test@example.com, productId=1
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 출금 완료 - email=test@example.com, sourceAccount=123-4567-8901, amount=1000000
+[2026-03-19 23:23:33] [Test worker] INFO  com.hanaro.service.AccountService - 계좌 생성 완료: 034-5239-3246, initialBalance=0
+[2026-03-19 23:23:33] [Test worker] INFO  c.hanaro.service.SubscriptionService - 상품 가입 완료 - subscriptionId=3, email=test@example.com
+[2026-03-19 23:23:34] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=null
+[2026-03-19 23:23:34] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 회원 조회 - keyword=test
+[2026-03-19 23:23:34] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 만기 처리 시도 - subscriptionId=1
+[2026-03-19 23:23:34] [Test worker] INFO  com.hanaro.service.UserAdminService - 관리자 가입 내역 조회 - userId=1, status=ACTIVE
